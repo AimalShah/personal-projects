@@ -1,11 +1,24 @@
-# DAY 1  13-02-2025
+# Studio
 
-### Home Page
-- [x] NavBar
-- [x] Hero Section
-- [ ] About Section
-- [ ] Work Sec
-- [ ] Contact
-- [ ] Footer
-- [ ] Responsiveness
+A creative studio website.
 
+## Features
+
+- Testimonials carousel
+- Marquee animations
+- Scroll-triggered animations
+- Custom header with navigation
+- Mock data for content
+
+## Tech Stack
+
+- Next.js 15
+- TypeScript
+- Tailwind CSS
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```

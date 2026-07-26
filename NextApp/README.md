@@ -1,15 +1,26 @@
-# T3 APP
+# NextApp
 
-## TODO
+A starter T3 App project with file upload support.
 
-- [x] Make it deploy (vercel)
-- [x] scaffold basic ui with mock data
-- [x] Tidy up build process
-- [x] Setup a database
-- [x] Attach database to ui
-- [x] Add auth (w/ clerk)
-- [ ] Error management (w/ Sentry)
-- [ ] Add image upload
-- [ ] Routing/image page
-- [ ] Delete button ( w / Server Actions)
-  
+## Features
+
+- File upload via Uploadthing
+- Authentication ready
+- API routes
+
+## Tech Stack
+
+- Create T3 App (Next.js 14)
+- TypeScript
+- Drizzle ORM
+- PostgreSQL
+- Uploadthing
+- shadcn/ui components
+
+## Run Locally
+
+```bash
+npm install
+npm run db:push
+npm run dev
+```
