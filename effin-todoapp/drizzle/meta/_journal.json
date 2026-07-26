@@ -1,0 +1,13 @@
+{
+  "version": "6",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1721658967538,
+      "tag": "0000_clear_sebastian_shaw",
+      "breakpoints": true
+    }
+  ]
+}

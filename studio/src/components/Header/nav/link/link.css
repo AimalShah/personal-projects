@@ -1,0 +1,46 @@
+.link {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.link .indicator {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: -30px;
+}
+
+@media (max-width: 1024px) { /* Tablets */
+    .link {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .link .indicator {
+        left: -20px;
+    }
+}
+
+@media (max-width: 768px) { /* Small tablets & large phones */
+    .link {
+        justify-content: center;
+    }
+    .link .indicator {
+        width: 8px;
+        height: 8px;
+        left: -15px;
+    }
+}
+
+@media (max-width: 480px) { /* Mobile phones */
+    .link {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+    .link .indicator {
+        width: 6px;
+        height: 6px;
+        left: -10px;
+    }
+}

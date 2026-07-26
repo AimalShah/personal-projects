@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #424140;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+@font-face {
+  font-family: 'ChampionHTF';
+  src: url("../../public/fonts/Champion-HTF-Heavyweight.otf") format('opentype');  
+}
+
+@font-face {
+  font-family: 'Sohne';
+  src: url('../../public/fonts/TestSohneBreit-Buch-BF663d89ca2ff42.otf') format('opentype');
+}
+
+body {
+  color: var(--foreground);
+  background: #2c2929;
+  font-family: Helvetica, sans-serif;
+}
+               

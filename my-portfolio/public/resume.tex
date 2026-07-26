@@ -1,0 +1,171 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%    The MIT License (MIT)
+%
+%    Copyright (c) 2021 Jitin Nair
+%
+%    Permission is hereby granted, free of charge, to any person obtaining a copy
+%    of this software and associated documentation files (the "Software"), to deal
+%    in the Software without restriction, including without limitation the rights
+%    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%    copies of the Software, and to permit persons to whom the Software is
+%    furnished to do so, subject to the following conditions:
+%
+%    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%    THE SOFTWARE.
+%
+%
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+%----------------------------------------------------------------------------------------
+%    DOCUMENT DEFINITION
+%----------------------------------------------------------------------------------------
+
+\documentclass[a4paper,11pt]{article}
+
+%----------------------------------------------------------------------------------------
+%    PACKAGES
+%----------------------------------------------------------------------------------------
+\usepackage{url}
+\usepackage{parskip}
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.9]{geometry}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\newcolumntype{C}{>{\centering\arraybackslash}X}
+\usepackage{supertabular}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{10pt}
+
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\usepackage{fontawesome5}
+
+\newenvironment{jobshort}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    \end{tabularx}
+    }
+    {
+    }
+
+\newenvironment{joblong}[2]
+    {
+    \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & \hfill &  #2 \\[3.75pt]
+    \end{tabularx}
+    \begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt,label=--]
+    }
+    {
+    \end{itemize}
+    \end{minipage}
+    }
+
+%----------------------------------------------------------------------------------------
+%    BEGIN DOCUMENT
+%----------------------------------------------------------------------------------------
+\begin{document}
+
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%    TITLE
+%----------------------------------------------------------------------------------------
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\Huge{Aimal Shah} \\[7.5pt]
+\href{https://github.com/aimalshah}{\raisebox{-0.05\height}\faGithub\ aimalshah} \ $|$ \
+\href{https://linkedin.com/in/aimalshah}{\raisebox{-0.05\height}\faLinkedin\ /aimalshah} \ $|$ \
+\href{https://aimalshah.vercel.app}{\raisebox{-0.05\height}\faGlobe\ aimalshah.vercel.app} \ $|$ \
+\href{mailto:aimalshah62@gmail.com}{\raisebox{-0.05\height}\faEnvelope\ aimalshah62@gmail.com} \ $|$ \
+\href{tel:+923420038491}{\raisebox{-0.05\height}\faMobile\ +92 342 0038491} \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%    SUMMARY
+%----------------------------------------------------------------------------------------
+
+\section{Summary}
+Full-stack developer with deep experience building production-grade web applications across mobile, backend, and frontend domains. Proficient in TypeScript, React, Next.js, Node.js, and modern database systems. Passionate about clean architecture, real-time systems, and developer tooling. Actively seeking freelance and internship opportunities.
+
+%----------------------------------------------------------------------------------------
+%    WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\section{Work Experience}
+
+\begin{joblong}{Full-Stack Developer (Freelance)}{Jan 2023 -- Present}
+\item Built and deployed full-stack applications using React, Next.js, Express, and PostgreSQL
+\item Developed real-time bidding platform with WebSocket integration and BullMQ job queues
+\item Implemented payment processing with Stripe and authentication with JWT/Supabase
+\end{joblong}
+
+%----------------------------------------------------------------------------------------
+%    PROJECTS
+%----------------------------------------------------------------------------------------
+
+\section{Projects}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{BarterDash} & \hfill \href{https://github.com/AimalShah/BarterDash}{GitHub} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{Full-stack live auction platform (Turborepo monorepo, React Native, Express, Drizzle, Stripe, WebSockets, BullMQ). Features real-time bidding, payment processing, and job queue management.}  \\
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{MGA Trading (mgat)} & \hfill \href{https://github.com/AimalShah/mgat}{GitHub} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{Corporate web application for a Saudi Arabia-based electrical components supplier. Showcases 1,500+ products with dynamic catalog, MDX blog engine, and advanced SEO.}  \\
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Tetra Studio} & \hfill \href{https://github.com/AimalShah/tetrastudio}{GitHub} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{Design agency portfolio website built with React, Tailwind CSS, and Framer Motion. Features smooth animations, responsive layouts, and portfolio showcase.}  \\
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Tower of Mordoria} & \hfill \href{https://github.com/AimalShah/tower-of-mordoria}{GitHub} \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{2D tower defense game built in Java with libGDX. Custom game engine mechanics including wave spawning, pathfinding, and upgrade systems.}  \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%    EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2022 -- Present & Bachelor of Computer Science at \textbf{University of Engineering and Technology (UET), Peshawar} \hfill \normalsize(Expected Graduation: 2026) \\
+
+2020 -- 2022 & Higher Secondary School Certificate (HSSC) from \textbf{GOVERNMENT DEGREE COLLEGE MINGORA, SWAT} \hfill (Pre-Engineering, 3.8/4.0) \\
+
+2018 -- 2020 & Secondary School Certificate (SSC) from \textbf{NORTH SCHOOL MINGORA, SWAT} \hfill (Science, 4.0/4.0) \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%    SKILLS
+%----------------------------------------------------------------------------------------
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+Languages & \normalsize{TypeScript, JavaScript, Java, Python, C, C++, Lua}\\
+Frontend & \normalsize{React, Next.js, Astro, Tailwind CSS, Framer Motion}\\
+Backend & \normalsize{Express, Prisma, Drizzle, PostgreSQL, BullMQ, Stripe}\\
+Tools & \normalsize{Git, Docker, Neovim, Turborepo, Linux}\\
+\end{tabularx}
+
+\vfill
+\center{\footnotesize Last updated: \today}
+
+\end{document}

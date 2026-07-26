@@ -1,0 +1,58 @@
+---
+title: BarterDash
+status: complete
+tags:
+  - fullstack
+  - typescript
+  - auction
+  - mobile
+  - complete
+  - featured
+description: >-
+  BarterDash is a full-stack live auction platform built as a Turborepo
+  monorepo. It connects buyers and sellers through real-time bidding, combining
+  a React Native mobile frontend with an Express.js backend.
+repository: 'https://github.com/AimalShah/BarterDash'
+---
+
+# BarterDash
+
+**Status:** ✅ Complete
+
+**Repository:** [https://github.com/AimalShah/BarterDash](https://github.com/AimalShah/BarterDash)
+
+---
+
+## Overview
+
+BarterDash is a full-stack live auction platform built as a Turborepo monorepo. It connects buyers and sellers through real-time bidding, combining a React Native mobile frontend with an Express.js backend.
+
+## Tech Stack
+
+| Layer          | Technology                 |
+| -------------- | -------------------------- |
+| Frontend       | React Native (Expo)        |
+| Backend        | Express.js, Drizzle ORM    |
+| Database       | PostgreSQL (Supabase)      |
+| Authentication | JWT + Supabase Auth        |
+| Validation     | Zod                        |
+| Job Queue      | BullMQ + Redis             |
+| Payments       | Stripe                     |
+| Error Handling | neverthrow (Result/Either) |
+| Monorepo       | Turborepo                  |
+
+## Architecture
+
+The project follows a monorepo structure with a separate `apps/backend` and `apps/mobile` directory, alongside shared packages for common utilities. Turborepo manages the build pipeline for efficient caching and parallel task execution.
+
+## Key Features
+
+- **Real-time bidding**: Live auction mechanics with instant bid updates
+- **User authentication**: Secure JWT-based auth with Supabase integration
+- **Payment processing**: Stripe integration for transaction handling
+- **Job queue management**: BullMQ with Redis for async task processing
+- **Type-safe backend**: Full TypeScript implementation with Zod validation
+
+## Impact
+
+BarterDash demonstrates full-stack capability across mobile and backend domains, showcasing modern monorepo architecture, real-time systems design, and production-grade tooling choices.

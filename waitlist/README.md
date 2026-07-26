@@ -1,0 +1,1 @@
+# A simple waitlist for Trading website

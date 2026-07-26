@@ -1,0 +1,52 @@
+---
+title: barterdash-backend
+status: complete
+tags:
+  - backend
+  - typescript
+  - api
+  - express
+  - complete
+description: >-
+  The BarterDash Backend is the server-side component of the BarterDash live
+  auction platform. It provides a RESTful API layer built with Express.js and
+  Drizzle ORM, backed by PostgreSQL on Supabase.
+repository: 'https://github.com/AimalShah/barterdash-backend'
+---
+
+# barterdash-backend
+
+**Status:** ✅ Complete
+
+**Repository:** [https://github.com/AimalShah/barterdash-backend](https://github.com/AimalShah/barterdash-backend)
+
+---
+
+## Overview
+
+The BarterDash Backend is the server-side component of the BarterDash live auction platform. It provides a RESTful API layer built with Express.js and Drizzle ORM, backed by PostgreSQL on Supabase.
+
+## Tech Stack
+
+- **Runtime**: Node.js
+- **Framework**: Express.js 4.x
+- **ORM**: Drizzle ORM
+- **Database**: PostgreSQL (Supabase)
+- **Language**: TypeScript
+- **Auth**: JWT + Supabase Auth
+- **Validation**: Zod
+- **Job Queue**: BullMQ + Redis
+- **Payments**: Stripe
+- **Error Handling**: neverthrow (Result/Either pattern)
+
+## Key Features
+
+- Type-safe database queries with Drizzle ORM
+- Structured error handling using functional programming patterns
+- Asynchronous job processing via BullMQ
+- Secure payment integration with Stripe
+- Input validation with Zod schemas
+
+## Architecture
+
+The API follows a layered architecture separating routes, controllers, services, and data access layers. The Result/Either pattern from neverthrow ensures explicit error handling throughout the application.
